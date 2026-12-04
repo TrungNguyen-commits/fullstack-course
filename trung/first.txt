@@ -1,6 +1,9 @@
-trung oi co len 
-vi oi co len
+#include <iostream>
+using namespace std ;
 
-em la cua anh dung la cua ai
-
-are you ok???
+int main() { 
+    int n = 100 ;
+    for(int i=1;i<=n ; i++) {
+        cout<<"Trung yeu Vi" ;
+    }
+}
